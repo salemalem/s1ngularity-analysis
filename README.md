@@ -1,5 +1,7 @@
 # s1ngularity: the npm attack that used developers' own AI agents
 
+**English** · [Türkçe](README.tr.md)
+
 On 26–27 August 2025, eight malicious releases of the Nx build system, plus `@nx/*` plugins, were published to npm. A `postinstall` script did not search the disk itself. It looked for Claude Code, Gemini CLI or Amazon Q CLI on the machine and ran them with their permission prompts turned off, telling the agent to find secrets and wallet files. The results went to public GitHub repositories created with the victim's own token.
 
 This is a source-reconciled write-up: every fact below links to the public report it came from, and where the reports disagree (they disagree on at least ten points) both numbers are given. A dependency-free [checker](check-s1ngularity.mjs) covers lockfiles and the files the payload left behind.
